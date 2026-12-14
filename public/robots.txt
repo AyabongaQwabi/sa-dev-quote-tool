@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://quote.qwabi.co.za/sitemap.xml

@@ -1,0 +1,7 @@
+# Developer Quote Tool
+
+> Free quote calculator for South African developers: set your hourly rate, pick app or website features and get an estimate of scope, time and cost in rand.
+
+## Pages
+- [Home](https://quote.qwabi.co.za/)
+- [Get a quote](https://quote.qwabi.co.za/get-a-quote): the calculator

@@ -1,3 +1,4 @@
+import Head from 'next/head';
 import GetAQuote from '@/components/GetAQuote';
 
 /**
@@ -7,6 +8,16 @@ import GetAQuote from '@/components/GetAQuote';
 export default function GetAQuotePage() {
   return (
     <div className="min-h-screen bg-gray-50 py-8 dark:bg-gray-900">
+      <Head>
+        <title>Get a quote | Developer Quote Tool</title>
+        <meta name="description" content="Free quote calculator for South African developers: set your hourly rate, pick app or website features and get an estimate of scope, time and cost in rand." />
+        <link rel="canonical" href="https://quote.qwabi.co.za/get-a-quote" />
+        <meta property="og:type" content="website" />
+        <meta property="og:url" content="https://quote.qwabi.co.za/get-a-quote" />
+        <meta property="og:title" content="Get a quote | Developer Quote Tool" />
+        <meta property="og:description" content="Free quote calculator for South African developers: set your hourly rate, pick app or website features and get an estimate of scope, time and cost in rand." />
+        <meta name="twitter:card" content="summary" />
+      </Head>
       <div className="container mx-auto px-4 max-w-4xl relative">
         <header className="text-center mb-8">
           <h1 className="text-3xl sm:text-4xl font-bold text-cyan-800 dark:text-cyan-200 mb-3">

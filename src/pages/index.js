@@ -1,3 +1,4 @@
+import Head from 'next/head';
 import Link from 'next/link';
 
 /**
@@ -6,6 +7,17 @@ import Link from 'next/link';
 export default function Home() {
   return (
     <div className="min-h-screen bg-gray-50 dark:bg-gray-900 flex flex-col items-center justify-center px-4">
+      <Head>
+        <title>Developer Quote Tool | App and website pricing calculator</title>
+        <meta name="description" content="Free quote calculator for South African developers: set your hourly rate, pick app or website features and get an estimate of scope, time and cost in rand." />
+        <link rel="canonical" href="https://quote.qwabi.co.za/" />
+        <meta property="og:type" content="website" />
+        <meta property="og:url" content="https://quote.qwabi.co.za/" />
+        <meta property="og:title" content="Developer Quote Tool | App and website pricing calculator" />
+        <meta property="og:description" content="Free quote calculator for South African developers: set your hourly rate, pick app or website features and get an estimate of scope, time and cost in rand." />
+        <meta name="twitter:card" content="summary" />
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context": "https://schema.org", "@type": "WebApplication", "name": "Developer Quote Tool", "url": "https://quote.qwabi.co.za", "applicationCategory": "BusinessApplication", "operatingSystem": "Any", "description": "Free quote calculator for South African developers: set your hourly rate, pick app or website features and get an estimate of scope, time and cost in rand.", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "ZAR"}}) }} />
+      </Head>
       <h1 className="text-3xl font-bold text-cyan-800 dark:text-cyan-200 mb-4">
         Developer quote tool
       </h1>
